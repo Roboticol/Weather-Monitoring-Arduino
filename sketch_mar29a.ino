@@ -1,7 +1,6 @@
 #include <Wire.h>
 #include <LiquidCrystal_I2C.h>
 #include <DHT.h>
-#include <Adafruit_BMP280.h>
 
 #define DHTPIN 2
 #define DHTTYPE DHT11
@@ -9,7 +8,6 @@
 
 DHT dht(DHTPIN, DHTTYPE);
 LiquidCrystal_I2C lcd(LCDADD, 16, 2);
-Adafruit_BMP280 bmp;
 
 void printlcd(char* text, uint8_t x, uint8_t y, int clear) {
   if (clear == 1) lcd.clear();
